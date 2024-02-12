@@ -1,1 +1,0 @@
-![libro](https://www.normainfantilyjuvenil.com/co/uploads/2019/01/9789580010753.jpg)
