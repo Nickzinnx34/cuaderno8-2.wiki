@@ -1,5 +1,2 @@
-IE Fe y Alegría
-Nicolás De Jongh
-Tecnología e Informática
-Medellín Colombia
-2024
+Cuaderno De Nicolas De Jongh
+[JUANPEREZU.COM](htts://wwwjuanc)
