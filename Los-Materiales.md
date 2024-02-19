@@ -1,0 +1,7 @@
+# los Materiales 
+
+![image](https://github.com/Nickzinnx34/cuaderno8-2/assets/158088225/224e7f35-def8-4537-ab99-566eedb102f4)
+
+Denificion: Los materiales se refieren a las sustancias de las cuales están hechos los objetos. Pueden ser naturales o creados por el ser humano, y se utilizan en una amplia variedad de aplicaciones, desde la construcción y la fabricación hasta la tecnología y la medicina. Los materiales pueden clasificarse en diferentes categorías, como metales, plásticos, cerámicas, vidrio, textiles, entre otros, cada uno con propiedades y características específicas que los hacen adecuados para distintos usos.
+
+Tipo de materia Los materiales se pueden clasificar en diferentes categorías según sus propiedades y composición. Algunos tipos comunes de materiales incluyen:1. Metales:<br _istranslated="1"><br _istranslated="1"> Ejemplos incluyen el hierro, aluminio, cobre y oro. <br _istranslated="1">2. Polímeros: Incluyen plásticos y caucho. <br _istranslated="1">3. Cerámicos: Como la arcilla, porcelana y materiales refractarios. <br _istranslated="1">4. Compuestos: Mezclas de diferentes materiales, como el hormigón o el fibra de carbono. <br _istranslated="1">5. Materiales naturales: Tales como madera, cuero, algodón y lana. <br _istranslated="1">6. Materiales sintéticos: Creados por el ser humano, como el nylon o el poliéster. <br _istranslated="1"><br _istranslated="1">Estas son solo algunas de las muchas categorías de materiales que existen, y cada una posee propiedades y aplicaciones únicas.
