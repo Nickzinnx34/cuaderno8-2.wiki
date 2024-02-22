@@ -11,4 +11,14 @@ Samuel Ordoñez Garces
 
 Sebastián Madera Diaz
 
-**PROPUESTA 1**
+**PROPUESTA #1**
+
+La reconstrucción del punte de allí para mejorar el paso diario de los estudiantes y las personas que pasan cotidianamente por hay.
+
+Propuesta #2**
+
+Hallas formas de reducir drasticamente la contaminación en Venezuela y el mundo.
+
+Propuesta #2**
+
+Buscar la consecuencia del calentamiento global para poder poder darle una solución para lograr salvar la fauna y flora.
