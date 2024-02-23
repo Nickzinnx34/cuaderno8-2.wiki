@@ -19,6 +19,10 @@ Propuesta #2**
 
 Hallas formas de reducir drasticamente la contaminación en Venezuela y el mundo.
 
-Propuesta #2**
+Propuesta #3**
 
 Buscar la consecuencia del calentamiento global para poder poder darle una solución para lograr salvar la fauna y flora.
+
+Propuesto #4**
+
+Buscar formas de arreglar la desnutrición en Venezuela y el mundo.
