@@ -167,3 +167,40 @@ Las normas INCOTEC se aplican en diversos sectores, tales como:
 - **Educación**: Estándares para la gestión de calidad en instituciones educativas.
 
 Implementar normas INCOTEC puede resultar en una serie de beneficios significativos para las organizaciones, incluyendo una mayor eficiencia operativa, cumplimiento normativo, mejora de la calidad y satisfacción del cliente, y una mayor competitividad en el mercado.
+
+7- La rotulación en dibujo técnico se refiere a la práctica de añadir texto y anotaciones a los dibujos técnicos. Esto incluye la identificación de piezas, dimensiones, especificaciones, instrucciones y otra información relevante. La rotulación es crucial para la claridad y comprensión del dibujo, permitiendo que diferentes personas, como ingenieros, arquitectos y fabricantes, interpreten el diseño de manera correcta y uniforme.
+
+### Propósitos y Beneficios de la Rotulación en Dibujo Técnico
+
+1. **Claridad y Precisión**: La rotulación proporciona información detallada sobre las dimensiones, materiales y acabados de los componentes, lo que garantiza que todos los aspectos del diseño sean entendidos de manera precisa.
+
+2. **Comunicación Eficaz**: Facilita la comunicación entre los diferentes miembros de un equipo de proyecto, asegurando que todos comprendan los detalles y especificaciones del diseño.
+
+3. **Estándares Uniformes**: Ayuda a mantener la consistencia y uniformidad en los dibujos técnicos, especialmente cuando se sigue un estándar de rotulación específico, como las normas ISO.
+
+4. **Reducción de Errores**: Al proporcionar información clara y detallada, se minimiza la posibilidad de errores durante la fabricación o construcción.
+
+### Elementos Comunes en la Rotulación
+
+1. **Títulos y Subtítulos**: Identificación general del dibujo y de las diferentes secciones del mismo.
+2. **Dimensiones**: Medidas exactas de las partes y componentes del dibujo.
+3. **Notas y Especificaciones**: Información adicional que no se puede representar gráficamente, como instrucciones de montaje, acabados superficiales, tolerancias, materiales, etc.
+4. **Identificación de Piezas**: Números o códigos que identifican cada componente del dibujo.
+5. **Símbolos**: Representaciones gráficas estandarizadas que comunican información adicional, como tipos de soldadura, tipos de superficie, etc.
+
+### Normas y Estándares
+
+Existen varias normas internacionales y nacionales que guían la rotulación en dibujo técnico, asegurando que la información se presente de manera clara y uniforme. Algunas de estas normas incluyen:
+
+- **ISO 128**: Norma internacional para la representación gráfica en dibujo técnico.
+- **ANSI/ASME Y14.5**: Norma estadounidense para anotaciones y dimensiones en dibujos técnicos.
+- **DIN**: Normas alemanas para el dibujo técnico y la rotulación.
+
+### Prácticas de Rotulación
+
+- **Tamaño de la Letra**: Debe ser legible y consistente a lo largo del dibujo.
+- **Estilo de la Letra**: Generalmente se usa una fuente sans-serif para mayor claridad.
+- **Orientación del Texto**: Debe estar alineado con las líneas del dibujo o con los ejes principales del objeto.
+- **Espaciado y Márgenes**: Adecuado espaciado entre líneas de texto y márgenes alrededor del texto para mejorar la legibilidad.
+
+La rotulación es una parte fundamental del dibujo técnico, ya que complementa la información gráfica con detalles esenciales, asegurando que el diseño sea interpretado y ejecutado correctamente.
