@@ -204,3 +204,24 @@ Existen varias normas internacionales y nacionales que guían la rotulación en 
 - **Espaciado y Márgenes**: Adecuado espaciado entre líneas de texto y márgenes alrededor del texto para mejorar la legibilidad.
 
 La rotulación es una parte fundamental del dibujo técnico, ya que complementa la información gráfica con detalles esenciales, asegurando que el diseño sea interpretado y ejecutado correctamente.
+
+8- Las escalas en dibujo son proporciones utilizadas para representar objetos, estructuras o espacios en un tamaño distinto al real, manteniendo una relación exacta entre las dimensiones del dibujo y las dimensiones reales. Estas escalas permiten que los dibujos técnicos sean claros y manejables, ya que no siempre es práctico o posible dibujar algo a su tamaño real.
+
+### Tipos de escalas
+
+1. **Escala de reducción**: Se usa cuando el objeto o espacio es demasiado grande para representarlo a tamaño real. Por ejemplo, planos de edificios, mapas, etc.
+   - Ejemplo: 1:100 (donde 1 unidad en el dibujo representa 100 unidades en la realidad).
+
+2. **Escala de ampliación**: Se emplea cuando el objeto es muy pequeño y necesita ser agrandado para mostrar detalles. 
+   - Ejemplo: 10:1 (donde 10 unidades en el dibujo representan 1 unidad en la realidad).
+
+3. **Escala natural**: Se utiliza cuando el objeto se dibuja a su tamaño real.
+   - Ejemplo: 1:1 (donde 1 unidad en el dibujo representa 1 unidad en la realidad).
+
+### Importancia de las escalas
+
+- **Precisión**: Aseguran que las proporciones y dimensiones del objeto sean exactas.
+- **Claridad**: Permiten representar objetos grandes o pequeños de manera comprensible.
+- **Comunicación**: Facilitan la comprensión y el intercambio de información técnica entre diferentes profesionales.
+
+Las escalas son esenciales en planos arquitectónicos, dibujos de ingeniería, mapas y otros documentos técnicos donde la precisión y la claridad son fundamentales.
