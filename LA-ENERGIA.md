@@ -14,3 +14,78 @@ LA ENERGIA DEL MARE O MAREOMOTRIZ APROVECHA LA FUERZA DE LAS MAREAS O DE LAS OLA
 
 #ENERGIA GEOTERMICA# 
 LA ENERGIA GEOTERMICA ES AQUELLA QUE APROVECHA LAS ALTAS TEMPERATURAS DE YASIMIENTOS BAJO LA SUPERFICIE TERRESTRE (NORMALMENTE VOLCANICOS) PARA LA GENERANCION DE ENERGIA A TRAVEZ DE CALOR, PUES SUELE ENCONTRARSE A 100 O 150 GRADOS CELSIUS 
+
+### ENERGIA NO ALTERNATIVA ### Las energías no renovables son aquellas fuentes de energía que se agotan con su uso y no se pueden regenerar a corto plazo. Estas fuentes de energía se han formado a lo largo de los años a partir de procesos geológicos y biológicos y su extracción libera energía almacenada
+
+1. **Energía Fósil:** Incluye el petróleo, el gas natural y el carbón, los cuales se formaron a partir de restos orgánicos de plantas y animales que se descompusieron durante millones de años.
+
+2. **Energía Nuclear:** Proviene de la fisión de átomos de uranio en reactores nucleares para generar calor, el cual se utiliza para producir electricidad.
+
+2- **Vehículos de energía o diésel gasóleo** los automóviles camiones o motocicletas que funcionan con motores que funciona con motores de combustión interna como gasolina o gasóleo como combustión interna petróleo crudo y son responsables de la movilidad en carreteras y autopistas en todo el mundo
+
+QUE TIPO DE ELEMENTOS FUNCIONA CIN LA ENERGIA NO RENOVABLE DEL CARBON
+QUE TIPO DE ELEMENTOS FUNCIONA CIN LA ENERGIA NO RENOVABLE DEL PETROLEO
+QUE TIPO DE ELEMENTOS FUNCIONA CIN LA ENERGIA NO RENOVABLE DEL GAS NATURAL
+
+SOLUCION
+CARBON: Generación de Electricidad: Plantas térmicas que queman carbón para producir electricidad.
+
+Industria del Acero: El carbón se utiliza en la producción de coque, un componente esencial en la fabricación de acero.
+
+Calefacción: Sistemas de calefacción que utilizan carbón para calentar edificios y hogares.
+
+Producción de Cemento: El carbón se utiliza como fuente de energía en la fabricación de cemento.
+
+Química: Se puede utilizar en la producción de productos químicos, como el metanol y otros derivados.
+
+Cocción: En algunas regiones, se utiliza carbón para cocinar alimentos.
+
+PETROLEO:Transporte:
+
+Vehículos de motor (automóviles, camiones, autobuses).
+Aeronaves (aviones que utilizan combustible de aviación).
+Embarcaciones (barcos y barcos de carga).
+Generación de Electricidad:
+
+Plantas eléctricas que queman petróleo para producir electricidad.
+Calefacción:
+
+Sistemas de calefacción en edificios que utilizan aceite de calefacción.
+Industria Química:
+
+Producción de plásticos, fertilizantes, productos farmacéuticos y otros productos químicos derivados del petróleo.
+Lubricantes:
+
+Aceites y grasas utilizados en maquinaria y vehículos.
+Cocción:
+
+Cocinas y estufas que utilizan gasóleo o gas natural derivado del petróleo.
+Asfalto:
+
+Utilizado en la construcción de carreteras y pavimentos.
+ 
+GAS NATURAL Generación de Electricidad:
+
+Plantas de energía que queman gas natural para producir electricidad de manera más limpia que el carbón.
+Calefacción:
+
+Sistemas de calefacción en hogares y edificios comerciales que utilizan calderas y estufas de gas.
+Cocción:
+
+Cocinas y estufas que funcionan con gas natural.
+Transporte:
+
+Vehículos que utilizan gas natural comprimido (GNC) como combustible.
+Industria Química:
+
+Producción de amoníaco y otros productos químicos, así como plásticos y fertilizantes.
+Secado y Procesamiento:
+
+Utilizado en procesos industriales como el secado de productos agrícolas y en la fabricación de vidrio y cerámica.
+Generación de Calor:
+
+Utilizado en procesos industriales que requieren calor, como la fundición y el tratamiento térmico de metales.
+
+
+
+
